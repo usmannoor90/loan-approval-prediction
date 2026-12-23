@@ -2,7 +2,10 @@ name: loan-env
 channels:
   - defaults
 dependencies:
-  - pandas
   - python=3.12
+  - pandas>=3.0  # the notebook selects text columns with dtype "str", which needs pandas 3
+  - numpy
+  - scikit-learn
+  - seaborn
+  - matplotlib
   - ipykernel
-
